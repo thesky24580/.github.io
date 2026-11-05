@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sleep-snore-tracker.sacredeel3.chatgpt.site/sitemap.xml
+Sitemap: https://thesky24580.github.io/.github.io/Sleep/sitemap.xml
