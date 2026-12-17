@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(1120px,88%);min-height:100svh;display:flex;flex-direction:column;background:#191a2c;color:#fafaff;font:16px Arial,sans-serif}
+header,footer,nav,.brand,.actions,.play{display:flex;align-items:center;gap:24px}
+header,footer{justify-content:space-between;padding:26px 0}
+header{border-bottom:1px solid #ffffff14;font-size:15px}
+.brand{gap:12px;font-size:21px;font-weight:bold;letter-spacing:-.8px}
+.brand img{border-radius:12px}
+a,button{color:inherit;text-decoration:none}
+button{background:none;border:none;font:inherit;cursor:pointer;padding:12px 0}
+a:hover,button:hover,.legal a,em,small{color:#53edff}
+.hero{flex:1;display:grid;grid-template-columns:56% 44%;align-items:center;padding:48px 0}
+small{font-weight:bold;font-size:12px;letter-spacing:2.5px}
+small:before{content:'';display:inline-block;width:9px;height:9px;background:#53edff;border-radius:50%;margin-right:12px;box-shadow:0 0 15px #53edff}
+h1{font-size:clamp(60px,7.8vw,101px);letter-spacing:-.075em;line-height:1.06;margin:22px 0}
+em{font-style:normal}
+p{color:#bec1d7;line-height:1.65;font-size:19px;max-width:450px}
+.actions{margin-top:36px;gap:30px}
+.play{background:#060710;border:1px solid #77798b;padding:9px 17px;border-radius:12px;gap:10px;font-size:10px;letter-spacing:.6px;text-align:left}
+.play b{display:block;font-size:21px;letter-spacing:-.7px;font-weight:500}
+.art{position:relative;overflow:hidden;width:95%;aspect-ratio:.84;justify-self:center;clip-path:polygon(0 0,80% 0,80% 71%,100% 71%,100% 100%,0 100%)}
+.art img{width:100%;position:absolute;left:0;top:-22%}
+footer{border-top:1px solid #ffffff20;color:#b8bbcf;font-size:14px}
+dialog{background:#252740;color:white;border:0;border-radius:20px;padding:0 20px 20px;max-width:94vw}
+dialog::backdrop{background:#080916df}
+form{text-align:right}
+form button{font-size:28px;padding:4px 8px}
+.screens{display:flex;gap:12px;overflow:auto;scroll-snap-type:x mandatory}
+.screens img{max-height:72svh;max-width:100%;border-radius:12px;scroll-snap-align:center}
+.legal{max-width:740px;margin:60px auto;overflow-wrap:anywhere}
+.legal h1{font-size:clamp(40px,6vw,68px)}
+.legal p{max-width:none;font-size:17px}
+h2{margin:38px 0 8px}
+@media(max-width:760px){
+.hero{grid-template-columns:minmax(0,1fr);text-align:center;padding:42px 0 24px}
+header{padding:16px 0}
+.actions{justify-content:center;gap:17px;font-size:14px;margin-top:22px}
+.play{padding:8px 12px}
+.play b{font-size:18px}
+h1{font-size:13vw;margin:16px 0}
+p{margin:auto;font-size:16px}
+.art{width:min(84%,340px);margin-top:24px}
+footer{flex-direction:column;gap:16px}
+.brand{font-size:18px}
+}
+
+
+
